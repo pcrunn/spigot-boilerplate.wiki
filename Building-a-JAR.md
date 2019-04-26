@@ -15,6 +15,6 @@ A build tool is a program that reads your code, and converts it into binary code
 
 I bet you skipped the Introduction because you're bored. But it's important to understand how it works.
 To build it, go to the Maven section on IntelliJ IDEA, and double click Lifecycle, then double click package.
-![](https://prnt.sc/nhb8f0)
+![](https://i.imgur.com/X1Rqhy2.png)
 And the JAR file will appear at target/spigot-boilerplate-1.0-SNAPSHOT.jar
 You can take it and put it on a server and you can finally test it!
